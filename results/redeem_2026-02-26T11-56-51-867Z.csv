@@ -1,0 +1,5 @@
+email,key,success,timestamp,error,product_name,activation_time_ms,region
+hrsw728zv4@outlook.com,XXXXX-XXXXX-XXXXX-XXXXX-XXXXX,NO,2026-02-26T11:56:49.711Z,page.goto: net::ERR_PROXY_CONNECTION_FAILED at https://login.live.com/
+Call log:
+[2m  - navigating to "https://login.live.com/", waiting until "domcontentloaded"[22m
+,,,

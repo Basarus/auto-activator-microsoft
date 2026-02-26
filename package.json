@@ -1,0 +1,31 @@
+{
+  "name": "microsoft-redeem",
+  "version": "1.0.0",
+  "description": "Microsoft redeem automation",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "bottleneck": "^2.19.5",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.3.1",
+    "node-fetch": "^2.7.0",
+    "otpauth": "^9.2.0",
+    "ping": "^0.4.4",
+    "playwright": "^1.42.1",
+    "proxy-agent": "^6.3.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.34",
+    "@types/node-fetch": "^2.6.13",
+    "@typescript-eslint/eslint-plugin": "^8.56.1",
+    "@typescript-eslint/parser": "^8.56.1",
+    "eslint": "^9.39.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

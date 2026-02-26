@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-02-26T11:56:51.867Z",
+  "total": 1,
+  "success": 0,
+  "failed": 1,
+  "successRate": "0.00%",
+  "results": [
+    {
+      "email": "hrsw728zv4@outlook.com",
+      "key": "XXXXX-XXXXX-XXXXX-XXXXX-XXXXX",
+      "success": false,
+      "timestamp": "2026-02-26T11:56:49.711Z",
+      "error": "page.goto: net::ERR_PROXY_CONNECTION_FAILED at https://login.live.com/\nCall log:\n\u001b[2m  - navigating to \"https://login.live.com/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+    }
+  ]
+}

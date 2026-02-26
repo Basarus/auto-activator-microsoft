@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-02-26T12:09:58.754Z",
+  "total": 1,
+  "success": 1,
+  "failed": 0,
+  "successRate": "100.00%",
+  "results": [
+    {
+      "email": "hrsw728zv4@outlook.com",
+      "key": "XXXXX-XXXXX-XXXXX-XXXXX-XXXXX",
+      "success": true,
+      "timestamp": "2026-02-26T12:09:54.136Z",
+      "details": {
+        "activationTime": 97297,
+        "region": "t, y"
+      }
+    }
+  ]
+}

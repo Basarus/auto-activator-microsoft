@@ -1,0 +1,8 @@
+{
+  "server": "t, y.vanyavpn.co",
+  "server_port": 443,
+  "password": "xrurux.ru/vanya/82e1e2ec-ef79-4219-afeb-5e2854848eb7",
+  "method": "chacha20-ietf-poly1305",
+  "local_address": "127.0.0.1",
+  "local_port": 1080
+}
